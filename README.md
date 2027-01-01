@@ -1,6 +1,6 @@
 # Internet Services Practical
 
-Antivirus detects, blocks and removes malicious software. A firewall filters incoming and outgoing network traffic according to the security rules. This repository helps us to understand how to be safe on internet while browsing it. One can use tools such as GitHub and Google Docs with proper safety and security by understanding the internet services pratical assignmnet.
+Antivirus detects, blocks and removes malicious software. A firewall filters incoming and outgoing network traffic according to the security rules. This repository helps us to understand how to be safe on internet while browsing it. One can use tools such as GitHub and Google Docs with proper safety and security by understanding the internet services pratical assignment.
 
 ## Security Concepts Covered
 
